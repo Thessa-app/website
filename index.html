@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thessa thesis assistant</title>
+<meta name="claude:search" content="Product website for Thessa, an assistant for thesis supervisors that universities run on their own servers. It shows two rubric questions answered on an example proposal, real app screens for rubric checks, references, feedback and debate, how a university gets it, and common questions. Illustrated desk by a window with canal houses at the top, yellow, teal and red throughout.">
+<meta name="description" content="Thessa goes through the rubric and the references of a thesis proposal, so you can give your attention to the academic work. It runs on the servers of your university.">
+<link rel="icon" href="img/icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <img class="scene" src="img/hero.svg" alt="">
+  <nav>
+    <a class="logo" href="#top" id="top"><img src="img/icon.svg" width="38" height="38" alt="">Thessa</a>
+    <a class="link" href="#example">Example</a>
+    <a class="link" href="#does">What it does</a>
+    <a class="link" href="#local">Privacy</a>
+    <a class="link" href="#start">For universities</a>
+    <a class="link" href="#questions">Questions</a>
+  </nav>
+  <div class="open">
+    <div class="pitch">
+      <h1>Read the thesis. Leave the checklist to Thessa.</h1>
+      <p>A good thesis is a pleasure to read. The rubric still has to be checked. Thessa puts the required parts side by side, so you can look at the academic work again.</p>
+      <p class="buttons">
+        <a class="go" href="#contact">Ask for a demo</a>
+        <a class="see" href="#example">See an example</a>
+      </p>
+      <p class="note">For universities and academic centres. Runs on your own servers.</p>
+    </div>
+    <div class="laptop"><img src="img/rubric.webp" width="1440" height="900" alt="Thessa on a laptop: the scores for each rubric question of an example thesis proposal"></div>
+  </div>
+</header>
+
+<main>
+<section class="teal" id="example">
+  <div class="wrap two">
+    <div>
+      <h2>Two questions you no longer have to search for</h2>
+      <p>We gave Thessa a proposal about shared bikes at railway stations. Choose a question and see what comes back.</p>
+      <div class="switch" role="group" aria-label="Question about the example proposal">
+        <button type="button" id="methods" aria-pressed="true">Were methods compared?</button>
+        <button type="button" id="old" aria-pressed="false">Are there references from before 2008?</button>
+      </div>
+      <div aria-live="polite">
+        <p class="says" id="says">Yes. Thessa names the three methods, a random forest, XGBoost and an LSTM, and quotes the research question that compares them.</p>
+      </div>
+      <p>You read. Thessa lines up the parts. The judgement is yours.</p>
+      <p class="note">Real screens from Thessa with a small local model, Llama 3.2. The proposal is made up for this example.</p>
+    </div>
+    <img class="screen" id="result" src="img/methods-phone.webp" width="780" height="1017" alt="Thessa’s answer to “Does the proposal include model comparison?”, with the three algorithms and a quote from the proposal">
+  </div>
+</section>
+
+<section id="does">
+  <div class="wrap">
+    <h2>The required parts, side by side</h2>
+    <p class="lead">Assessing a thesis takes professional judgement and a standard form. Thessa prepares the form, so your time goes to the judgement.</p>
+  </div>
+  <div class="wrap two wide-right">
+    <div>
+      <h3>Is everything from the rubric there?</h3>
+      <p>Thessa asks the proposal 25 questions about the general quality, motivation, research and literature. For each one you get an answer, a quote to look up, a suggestion and a score from 1 to 10.</p>
+      <p>The quote takes you to the passage, so you can judge it yourself.</p>
+    </div>
+    <picture><source media="(max-width: 600px)" srcset="img/answers-phone.webp"><img class="screen" src="img/answers.webp" width="1700" height="880" loading="lazy" alt="Two rubric questions about the research, each with a score, an answer and a suggestion"></picture>
+  </div>
+  <div class="wrap">
+    <div class="two">
+      <h3>Which sources does the student use?</h3>
+      <p>The reference list becomes a table with title, journal, year and DOI. Sort it by year and you see at once how recent the literature is.</p>
+    </div>
+    <picture><source media="(max-width: 600px)" srcset="img/references-phone.webp"><img class="screen" src="img/references.webp" width="1800" height="391" loading="lazy" alt="Table of seven references sorted by year, from 1997 to 2021, with journal, volume, pages and DOI"></picture>
+  </div>
+</section>
+
+<section class="cream">
+  <div class="wrap two wide-right">
+    <div>
+      <h3>What could the student improve?</h3>
+      <p>Thessa summarizes the proposal topic by topic and turns that into draft feedback. Use what you agree with, and put it in your own words.</p>
+    </div>
+    <picture><source media="(max-width: 600px)" srcset="img/feedback-phone.webp"><img class="screen" src="img/feedback.webp" width="1480" height="820" loading="lazy" alt="Draft feedback on the example proposal, written by Thessa"></picture>
+  </div>
+  <div class="wrap two wide-left">
+    <picture><source media="(max-width: 600px)" srcset="img/debate-phone.webp"><img class="screen" src="img/debate.webp" width="1480" height="606" loading="lazy" alt="The simulated student answers the feedback on the example proposal"></picture>
+    <div>
+      <h3>How would the discussion go?</h3>
+      <p>A simulated student answers the feedback, a professor pushes back and a reviewer adds a second opinion. It ends with a plan for the next version, which helps you prepare the real conversation.</p>
+      <p>You can also ask your own questions about the proposal in the chat.</p>
+    </div>
+  </div>
+</section>
+
+<section class="teal" id="local">
+  <div class="wrap two">
+    <div>
+      <h2>Yes, it is AI. No, that is not the point.</h2>
+      <p class="lead">Thessa is a practical tool that runs on the servers of your institution. A student’s work does not have to go to an AI company to be checked.</p>
+    </div>
+    <ul class="plain">
+      <li><b>The proposal stays in house</b>The PDF is read on your server, and the language model runs there too.</li>
+      <li><b>You choose the model</b>Thessa works with open language models of different sizes, so it can fit the hardware you have.</li>
+      <li><b>One lookup goes online</b>To find a DOI, Thessa sends the titles in the reference list to Crossref, a public register of publications.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="limits">
+  <div class="wrap two">
+    <div>
+      <h2>What Thessa is not</h2>
+      <p class="lead">It helps you prepare an assessment. It does not make one.</p>
+    </div>
+    <ul class="plain">
+      <li><b>Not an examiner.</b> A score says how clearly Thessa could answer the question from the text. It is not a grade.</li>
+      <li><b>Not always right.</b> A language model can miss something that is there, or misread it. Check the quote in the text.</li>
+      <li><b>Not a plagiarism or AI detector.</b> Thessa does not say who wrote the text.</li>
+      <li><b>Not made for every rubric yet.</b> The questions are written for data science proposals. They can be adapted to other programmes.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="cream" id="start">
+  <div class="wrap">
+    <h2>We install it at your university</h2>
+    <p class="lead">Thessa is for universities and other academic centres. Supervisors only need a browser.</p>
+    <ol class="steps">
+      <li><h3>See it work</h3><p>We show you Thessa on an example proposal, and you ask what you need to know.</p></li>
+      <li><h3>We install it</h3><p>We set up Thessa and the language model by hand on your own servers, together with your IT department.</p></li>
+      <li><h3>Compare with your own judgement</h3><p>Start with proposals you have already assessed. Then you know what Thessa should find, and you can judge how much it helps.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="questions">
+  <div class="wrap two">
+    <h2>Questions supervisors ask</h2>
+    <div>
+      <details open><summary>Does Thessa grade my students?</summary><p>No. It answers the rubric questions with quotes from the text, and scores how clear each answer is. You read the work and you decide on the grade.</p></details>
+      <details><summary>Can I use it for a complete thesis?</summary><p>Thessa is built around the thesis proposal. You can upload any thesis as a PDF, but the rubric questions are about a proposal, and a long text asks more of your server.</p></details>
+      <details><summary>What does our IT department need to provide?</summary><p>A server that can run a language model. The examples on this page come from Llama 3.2, a small model of 2 GB that also runs without a graphics card, only slower. Larger models need more memory.</p></details>
+      <details><summary>Does any text leave the university?</summary><p>The proposal itself does not. To look up DOIs, Thessa sends the titles in the reference list to Crossref.</p></details>
+      <details><summary>Can Thessa use our own rubric?</summary><p>The questions are plain sentences, so they can be adapted. Tell us which rubric you use and we will look at it with you.</p></details>
+      <details><summary>What does it cost?</summary><p>That depends on your institution. Get in touch and we will make you an offer.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap two">
+    <div>
+      <h2>Would Thessa help your supervisors?</h2>
+      <p class="lead">Ask for a demo, or tell us about your programme and its rubric.</p>
+      <a class="go" href="mailto:thessa-app@proton.me?subject=Thessa%20demo">thessa-app@proton.me</a>
+    </div>
+    <div class="small">
+      <p>Made by Erdogan Taskesen.</p>
+      <p>Thessa supports the supervisor and does not replace one. Always check its answers against the text. The examiner remains responsible for the assessment.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
